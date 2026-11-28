@@ -28,6 +28,8 @@ import AnimatedItem from '@/components/AnimatedItem';
 import { useScrollAnimations } from '@/utils/useScrollAnimation';
 import { TEAM_MEMBERS } from '@/data/team';
 
+const SHOW_TEAM = false;
+
 const About = () => {
     useScrollAnimations();
     const [activeTestimonial, setActiveTestimonial] = useState(0);
@@ -246,7 +248,8 @@ const About = () => {
                 </div>
             </AnimatedSection>
 
-            {/* 5. Our Team */}
+            {/* 5. Our Team (hidden for now; set SHOW_TEAM to true to restore) */}
+            {SHOW_TEAM && (
             <AnimatedSection className="py-24 bg-white" id="team">
                 <div className="container mx-auto px-4 max-w-7xl">
                     <div className="text-center mb-16">
@@ -348,6 +351,7 @@ const About = () => {
                     </div>
                 </div>
             </AnimatedSection>
+            )}
 
             {/* 6. Achievements */}
             <AnimatedSection className="py-24 bg-[#F9F9F9]" id="achievements">

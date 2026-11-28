@@ -81,10 +81,6 @@ const Navbar = () => {
             ]
         },
         {
-            name: "Our Team",
-            path: "/team"
-        },
-        {
             name: "About Us",
             path: "/about",
             subItems: [
